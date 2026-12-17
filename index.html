@@ -436,6 +436,11 @@ legend { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; color:
 .news-deal p { margin: 0 0 8px; }
 .news-deal .deal-links { margin: 6px 0 0; }
 @media (max-width: 620px) { .news-deal { grid-template-columns: 84px minmax(0, 1fr); gap: 16px; } .news-deal img { width: 84px; } }
+.partner { display: flex; align-items: center; gap: 28px; margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--line); }
+.partner img { width: 112px; height: 112px; flex: none; }
+.partner h3 { margin: 0 0 6px; }
+.partner p { margin: 0; }
+@media (max-width: 600px) { .partner { gap: 18px; } .partner img { width: 84px; height: 84px; } }
 </style>
 <script>/* Sunken Garden Advisory — shared header, footer and page behavior.
    Edit the nav, contact details and social links once here and every page updates. */
@@ -670,6 +675,10 @@ document.addEventListener("DOMContentLoaded", () => {
       <li><img src="images/logo-ibisworld.png" alt="IBISWorld"></li>
       <li><img src="images/logo-statista.png" alt="Statista"></li>
     </ul>
+    <div class="partner">
+      <img src="images/partner-lion-investing-society.jpg" alt="LMU Lion Investing Society logo">
+      <div><h3>Our Partner</h3><p>Sunken Garden Advisory is proud to partner with LMU Lion Investing Society.</p></div>
+    </div>
   </div>
 </section>
 
